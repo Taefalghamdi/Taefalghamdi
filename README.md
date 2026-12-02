@@ -11,7 +11,7 @@ I enjoy keeping systems running smoothly and building practical solutions with P
 - **AI & Deployment:** computer vision, deep learning (YOLOv5, VGG16), FastAPI, Docker, Firebase
 
 ### Featured projects
-- 🚗 **[SafeSteer](https://github.com/Taefalghamdi/SafeSteer)** – Real-time driver drowsiness detection with YOLOv5 on a Raspberry Pi. Graduation project, **2nd place** at Taif University CCIT. I owned the full hardware setup and trained the detection model.
+- 🚗 **[SafeSteer](https://github.com/Taefalghamdi/SafeSteer)** – Real-time driver drowsiness detection with YOLOv5 on a Raspberry Pi. Graduation project, **2nd place** at Taif University CCIT. I owned the full hardware setup and co-trained the detection model.
 - 🌿 **[Smart Plant Care](https://github.com/Taefalghamdi/smart-plant-care)** – Web app that predicts plant health from a photo (VGG16, FastAPI, Docker, Google Cloud Run, Streamlit). Data Science Bootcamp final project.
 
 ### Certifications
